@@ -1,0 +1,90 @@
+/* Reset CSS */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: "Noto Sans JP", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  background-color: #102339;
+  color: #fff;
+  line-height: 1.6;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  border: none;
+  outline: none;
+  background: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* カスタム変数 */
+:root {
+  /* 共通・PC版 */
+  --w_con_min_pc: 375px;
+  --w_con_max_pc: 980px;
+  --w_popup_max_pc:700px;
+  --txt_ttl_pc:1.5rem;
+  --txt_subttl_pc:1.3rem;
+  --txt_list_pc:1.25rem;
+  --txt_medium_pc:1rem;
+  --txt_small_pc:0.8rem;
+  --txt_bold:600;
+  --txt_normal:400;
+  --txt_lineheight:1.5;
+  --txt_m_top:1.2em;
+  --red: #790904; /* RGB:121,9,4 */
+  --gray: #757575;
+  --lightgray: #D9D9D9;
+  --navy: #102339;
+  --blue: #29628A; /* RGB:41,98,138 */
+  --form_radius_pc:30px;
+  --btn_radius_pc:10px;
+  /* SP版 */
+  --txt_ttl_sp:1.3rem;
+  --txt_subttl_sp:1.2rem;
+  --txt_list_sp:1.1rem;
+  --txt_medium_sp:0.9rem;
+  --txt_small_sp:0.8rem;
+  --txt_m_top_sp:1em;
+  --form_radius_sp:15px;
+  --btn_radius_sp:10px;
+}
+
+/* 共通CSS */
+
+/* SP版　*/
